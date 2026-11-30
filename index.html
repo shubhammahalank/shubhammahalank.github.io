@@ -1,1254 +1,551 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="google-site-verification" content="1e_7iYeRRtbRaJM55fcLM32gPNEe-qU7H0sgYJ4vcHo" />
-  <title>Shubham Mahalank</title>
-  <meta content="width=device-width, initial-scale=1.0" name="viewport">
-  <meta content="" name="keywords">
-  <meta content="" name="description">
-
-  <!-- Favicons -->
-  <link href="img/favicon.png" rel="icon">
-  <link href="img/apple-touch-icon.png" rel="apple-touch-icon">
-
-  <!-- Bootstrap CSS File -->
-  <link href="lib/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-
-  <!-- Libraries CSS Files -->
-  <link href="lib/font-awesome/css/font-awesome.min.css" rel="stylesheet">
-  <link href="lib/animate/animate.min.css" rel="stylesheet">
-  <link href="lib/ionicons/css/ionicons.min.css" rel="stylesheet">
-  <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
-  <link href="lib/lightbox/css/lightbox.min.css" rel="stylesheet">
-
-  <!-- Main Stylesheet File -->
-  <link href="css/style.css" rel="stylesheet">
-
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="google-site-verification" content="1e_7iYeRRtbRaJM55fcLM32gPNEe-qU7H0sgYJ4vcHo">
+  <meta name="description" content="Shubham Mahalank, Data Scientist at Caterpillar, working in applied machine learning, industrial analytics, and data engineering.">
+  <meta name="theme-color" content="#101320">
+  <title>Shubham Mahalank | Data Scientist</title>
+  <link rel="icon" href="img/favicon.png">
+  <script>
+    try {
+      if (localStorage.getItem("portfolio-theme") === "light") {
+        document.documentElement.dataset.theme = "light";
+      }
+    } catch {
+      // Some browsing contexts block storage. Dark mode remains the default.
+    }
+  </script>
+  <link rel="stylesheet" href="lib/font-awesome/css/font-awesome.min.css">
+  <link rel="stylesheet" href="css/portfolio.css">
+  <script src="js/portfolio.js" defer></script>
 </head>
-
 <body id="page-top">
-
-  <!--/ Nav Star /-->
-  <nav class="navbar navbar-b navbar-trans navbar-expand-md fixed-top" id="mainNav">
-    <div class="container">
-      <a class="navbar-brand js-scroll" href="#page-top">Shubham Mahalank</a>
-      <button class="navbar-toggler collapsed" type="button" data-toggle="collapse" data-target="#navbarDefault"
-        aria-controls="navbarDefault" aria-expanded="false" aria-label="Toggle navigation">
-        <span></span>
-        <span></span>
-        <span></span>
-      </button>
-      <div class="navbar-collapse collapse justify-content-end" id="navbarDefault">
-        <ul class="navbar-nav">
-          <li class="nav-item">
-            <a class="nav-link js-scroll active" href="#home">Home</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link js-scroll" href="#about">About</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link js-scroll" href="#skills">Skills</a>
-          </li>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link js-scroll" href="#experience">Experience</a>
-          </li>
-          <li class="nav-item">
-              <a class="nav-link js-scroll" href="#education">Education</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link js-scroll" href="#projects">Projects</a>
-        </li>
-          <li class="nav-item">
-              <a class="nav-link js-scroll" href="#achievements">Achievements</a>
-          </li>
-            <!-- <li class="nav-item">
-            <a class="nav-link js-scroll" href="#service">Services</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link js-scroll" href="#work">Work</a>
-          </li> -->
-          <!-- <li class="nav-item">
-            <a class="nav-link js-scroll" href="#blog">Blog</a>
-          </li> -->
-          <!-- <li class="nav-item">
-            <a class="nav-link js-scroll" href="#contact">Contact</a>
-          </li> -->
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <nav class="shell nav" aria-label="Main navigation">
+      <a class="brand" href="#home">Shubham Mahalank</a>
+      <div class="nav-links">
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#publications">Publications</a>
+        <a href="#education">Education</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+  <main class="shell" id="main-content" tabindex="-1">
+    <section class="hero" id="home" aria-labelledby="hero-title" tabindex="-1">
+      <div>
+        <p class="eyebrow">Data Scientist at Caterpillar</p>
+        <h1 id="hero-title" aria-label="Shubham Mahalank">
+          <span class="name-text" aria-hidden="true">
+            <span class="name-word"><span class="name-letter"><span>S</span></span><span class="name-letter"><span>h</span></span><span class="name-letter"><span>u</span></span><span class="name-letter"><span>b</span></span><span class="name-letter"><span>h</span></span><span class="name-letter"><span>a</span></span><span class="name-letter"><span>m</span></span></span>
+            <span class="name-word"><span class="name-letter"><span>M</span></span><span class="name-letter"><span>a</span></span><span class="name-letter"><span>h</span></span><span class="name-letter"><span>a</span></span><span class="name-letter"><span>l</span></span><span class="name-letter"><span>a</span></span><span class="name-letter"><span>n</span></span><span class="name-letter"><span>k</span></span></span>
+          </span>
+        </h1>
+        <div class="hero-copy">
+          <p>I build AI systems end to end, from preparing data and training machine learning and deep learning models to deploying them and monitoring how they perform in production.</p>
+          <p>I value reproducible experiments, evaluation that reflects real-world use, and straightforward engineering that makes models easier to maintain and improve.</p>
+        </div>
+        <div class="hero-contact">
+          <a class="talk-button" href="mailto:shubhammahalank@gmail.com"><span>Let's talk</span></a>
+          <div class="hero-settings" hidden>
+            <button class="settings-trigger settings-icon" type="button" aria-label="Site settings" aria-expanded="false"
+              aria-controls="hero-settings-controls">
+              <span aria-hidden="true">⚙&#xfe0e;</span>
+            </button>
+            <div class="settings-controls" id="hero-settings-controls" hidden>
+              <button class="theme-toggle settings-icon" type="button" aria-label="Light mode" aria-pressed="false">
+                <span class="settings-night" aria-hidden="true">☾</span>
+                <span class="settings-day" aria-hidden="true">☀&#xfe0e;</span>
+              </button>
+              <button class="music-toggle settings-icon" type="button" aria-label="Background music" aria-pressed="false"
+                title="Play Waiting Around">
+                <span aria-hidden="true">♫</span>
+              </button>
+            </div>
+          </div>
+        </div>
+        <audio id="hero-music" src="audio/waiting-around.mp3" preload="none" loop hidden></audio>
+        <p id="music-status" role="status" hidden></p>
+        <div class="profile-links">
+          <a href="https://github.com/shubhammahalank"><span class="fa fa-github" aria-hidden="true"></span>GitHub</a>
+          <a href="https://www.linkedin.com/in/shubhammahalank/"><span class="fa fa-linkedin" aria-hidden="true"></span>LinkedIn</a>
+          <a href="https://scholar.google.com/citations?user=rwENcusAAAAJ&amp;hl=en"><span class="fa fa-graduation-cap" aria-hidden="true"></span>Google Scholar</a>
+          <a href="https://www.kaggle.com/shubhammahalank"><span class="kaggle-icon" aria-hidden="true">k</span>Kaggle</a>
+          <a href="https://shubham-resume-72.firebaseapp.com/shubham-resume-72.pdf"><span class="fa fa-file-text-o" aria-hidden="true"></span>Résumé</a>
+        </div>
+      </div>
+    </section>
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div class="about-copy">
+        <h2 id="about-title">About me</h2>
+        <p class="bio">Data Scientist at Caterpillar with experience across the US and India, delivering machine learning, statistical analytics, data engineering, and industrial analytics solutions. Experience spanning asset monitoring, anomaly detection, fault-code analytics, Condition Monitoring, predictive modeling, and real-time data pipelines, with hands-on expertise in Python, SQL, Snowflake, Azure, and machine-learning methods. Contributed to Caterpillar initiatives including Automated Fault Code (AFC) Prioritized Service Events (PSE), Customer Value Agreements (CVA), RAM Premium and New Product Implementation (NPI), with demonstrated impact including $15M in Closed Won revenue and $1.2M in annual loss avoidance. Experienced working with global cross-functional teams to translate equipment and business data into actionable solutions.</p>
+      </div>
+      <figure class="portrait">
+        <img src="img/shubham-portrait.jpg" alt="Shubham Mahalank" width="1000" height="778" loading="lazy" decoding="async">
+      </figure>
+    </section>
+    <section class="impact" aria-label="Career highlights">
+      <div><strong>8 years</strong> <span>of professional experience</span></div>
+      <div><strong>8</strong> <span>International research publications with 205 citations</span></div>
+      <div><strong>3 specialties</strong> <span>Machine learning, data engineering, and industrial analytics</span></div>
+    </section>
+    <section class="section" id="projects">
+      <h2>Projects</h2>
+      <div class="grid project-grid">
+        <article class="card project-card">
+          <img class="project-thumbnail" src="img/projects/cuda-kernel-fusion.webp" alt="" width="640" height="360" loading="lazy" decoding="async">
+          <p class="meta">2026</p>
+          <h3>CUDA Kernel Fusion for Transformer Inference</h3>
+          <div class="project-links">
+            <a aria-disabled="true">GitHub</a>
+            <a aria-disabled="true">Project host</a>
+          </div>
+        </article>
+        <article class="card project-card">
+          <img class="project-thumbnail" src="img/projects/coreml-llm-quantization.webp" alt="" width="640" height="360" loading="lazy" decoding="async">
+          <p class="meta">2026</p>
+          <h3>On-Device LLM Quantization with Core ML</h3>
+          <div class="project-links">
+            <a aria-disabled="true">GitHub</a>
+            <a aria-disabled="true">Project host</a>
+          </div>
+        </article>
+        <article class="card project-card">
+          <img class="project-thumbnail" src="img/projects/vllm-serving.webp" alt="" width="640" height="360" loading="lazy" decoding="async">
+          <p class="meta">2025</p>
+          <h3>vLLM Serving Under a Latency SLO</h3>
+          <div class="project-links">
+            <a aria-disabled="true">GitHub</a>
+            <a aria-disabled="true">Project host</a>
+          </div>
+        </article>
+        <article class="card project-card">
+          <img class="project-thumbnail" src="img/projects/rag-release-gates.webp" alt="" width="640" height="360" loading="lazy" decoding="async">
+          <p class="meta">2025</p>
+          <h3>RAG Evaluation and Release Gates</h3>
+          <div class="project-links">
+            <a aria-disabled="true">GitHub</a>
+            <a aria-disabled="true">Project host</a>
+          </div>
+        </article>
+        <article class="card project-card">
+          <img class="project-thumbnail" src="img/projects/multi-gpu-training.webp" alt="" width="640" height="360" loading="lazy" decoding="async">
+          <p class="meta">2024</p>
+          <h3>Multi-GPU Training and Checkpoint Recovery</h3>
+          <div class="project-links">
+            <a aria-disabled="true">GitHub</a>
+            <a aria-disabled="true">Project host</a>
+          </div>
+        </article>
+        <article class="card project-card">
+          <img class="project-thumbnail" src="img/projects/coreml-vision.webp" alt="" width="640" height="360" loading="lazy" decoding="async">
+          <p class="meta">2024</p>
+          <h3>On-Device Vision Deployment with Core ML</h3>
+          <div class="project-links">
+            <a aria-disabled="true">GitHub</a>
+            <a aria-disabled="true">Project host</a>
+          </div>
+        </article>
+        <article class="card project-card">
+          <img class="project-thumbnail" src="img/projects/tensorrt-precision.webp" alt="" width="640" height="360" loading="lazy" decoding="async">
+          <p class="meta">2023</p>
+          <h3>TensorRT FP16 vs. INT8 Inference Benchmark</h3>
+          <div class="project-links">
+            <a aria-disabled="true">GitHub</a>
+            <a aria-disabled="true">Project host</a>
+          </div>
+        </article>
+        <article class="card project-card">
+          <img class="project-thumbnail" src="img/projects/drift-canary-rollback.webp" alt="" width="640" height="360" loading="lazy" decoding="async">
+          <p class="meta">2023</p>
+          <h3>Model Drift Detection and Canary Rollback</h3>
+          <div class="project-links">
+            <a aria-disabled="true">GitHub</a>
+            <a aria-disabled="true">Project host</a>
+          </div>
+        </article>
+        <article class="card project-card">
+          <img class="project-thumbnail" src="img/projects/two-stage-ranking.webp" alt="" width="640" height="360" loading="lazy" decoding="async">
+          <p class="meta">2022</p>
+          <h3>Two-Stage Retrieval and Ranking</h3>
+          <div class="project-links">
+            <a aria-disabled="true">GitHub</a>
+            <a aria-disabled="true">Project host</a>
+          </div>
+        </article>
+        <article class="card project-card">
+          <img class="project-thumbnail" src="img/projects/vision-training-pipeline.webp" alt="" width="640" height="360" loading="lazy" decoding="async">
+          <p class="meta">2022</p>
+          <h3>Reproducible Vision Training Pipeline</h3>
+          <div class="project-links">
+            <a aria-disabled="true">GitHub</a>
+            <a aria-disabled="true">Project host</a>
+          </div>
+        </article>
+        <article class="card project-card">
+          <img class="project-thumbnail" src="img/projects/streaming-anomaly-replay.webp" alt="" width="640" height="360" loading="lazy" decoding="async">
+          <p class="meta">2021</p>
+          <h3>Streaming Anomaly Detection with Event-Time Replay</h3>
+          <div class="project-links">
+            <a aria-disabled="true">GitHub</a>
+            <a aria-disabled="true">Project host</a>
+          </div>
+        </article>
+        <article class="card project-card">
+          <img class="project-thumbnail" src="img/projects/feature-parity.webp" alt="" width="640" height="360" loading="lazy" decoding="async">
+          <p class="meta">2021</p>
+          <h3>Training–Serving Feature Parity Tests</h3>
+          <div class="project-links">
+            <a aria-disabled="true">GitHub</a>
+            <a aria-disabled="true">Project host</a>
+          </div>
+        </article>
+        <article class="card project-card">
+          <img class="project-thumbnail" src="img/projects/demand-backtesting.webp" alt="" width="640" height="360" loading="lazy" decoding="async">
+          <p class="meta">2020</p>
+          <h3>Leakage-Safe Demand Forecast Backtesting</h3>
+          <div class="project-links">
+            <a aria-disabled="true">GitHub</a>
+            <a aria-disabled="true">Project host</a>
+          </div>
+        </article>
+        <article class="card project-card">
+          <img class="project-thumbnail" src="img/projects/calibrated-classification.webp" alt="" width="640" height="360" loading="lazy" decoding="async">
+          <p class="meta">2020</p>
+          <h3>Text Classification with Calibrated Abstention</h3>
+          <div class="project-links">
+            <a aria-disabled="true">GitHub</a>
+            <a aria-disabled="true">Project host</a>
+          </div>
+        </article>
+        <article class="card project-card">
+          <img class="project-thumbnail" src="img/projects/movie-recommender.webp" alt="" width="960" height="540" loading="lazy" decoding="async">
+          <p class="meta">2019</p>
+          <h3>Movie Recommendation System using Spark</h3>
+          <div class="project-links">
+            <a aria-disabled="true">GitHub</a>
+            <a aria-disabled="true">Project host</a>
+          </div>
+        </article>
+        <article class="card project-card">
+          <img class="project-thumbnail" src="img/projects/insurance-risk.webp" alt="" width="960" height="540" loading="lazy" decoding="async">
+          <p class="meta">2019</p>
+          <h3>Life Insurance Assessment and Analysis</h3>
+          <div class="project-links">
+            <a aria-disabled="true">GitHub</a>
+            <a aria-disabled="true">Project host</a>
+          </div>
+        </article>
+        <article class="card project-card">
+          <img class="project-thumbnail" src="img/projects/neighborhood-analysis.webp" alt="" width="960" height="540" loading="lazy" decoding="async">
+          <p class="meta">2019</p>
+          <h3>The Battle of Neighborhoods</h3>
+          <div class="project-links">
+            <a aria-disabled="true">GitHub</a>
+            <a aria-disabled="true">Project host</a>
+          </div>
+        </article>
+        <article class="card project-card">
+          <img class="project-thumbnail" src="img/projects/neural-style-transfer.webp" alt="" width="960" height="540" loading="lazy" decoding="async">
+          <p class="meta">2018</p>
+          <h3>Android Application for Neural Artistic Style Transfer</h3>
+          <div class="project-links">
+            <a aria-disabled="true">GitHub</a>
+            <a aria-disabled="true">Project host</a>
+          </div>
+        </article>
+        <article class="card project-card">
+          <img class="project-thumbnail" src="img/projects/sound-sensing-robot.webp" alt="" width="960" height="540" loading="lazy" decoding="async">
+          <p class="meta">2018</p>
+          <h3>Sound-sensing Navigating Robot</h3>
+          <div class="project-links">
+            <a aria-disabled="true">GitHub</a>
+            <a aria-disabled="true">Project host</a>
+          </div>
+        </article>
+        <article class="card project-card">
+          <img class="project-thumbnail" src="img/projects/crop-recommender.webp" alt="" width="960" height="540" loading="lazy" decoding="async">
+          <p class="meta">2016–2017</p>
+          <h3>Crop Recommendation System</h3>
+          <div class="project-links">
+            <a aria-disabled="true">GitHub</a>
+            <a aria-disabled="true">Project host</a>
+          </div>
+        </article>
+        <article class="card project-card">
+          <img class="project-thumbnail" src="img/projects/agricultural-quadcopter.webp" alt="" width="960" height="540" loading="lazy" decoding="async">
+          <p class="meta">2016–2017</p>
+          <h3>UAV i.e., Quadcopter with FPV for Agriculture Applications</h3>
+          <div class="project-links">
+            <a aria-disabled="true">GitHub</a>
+            <a aria-disabled="true">Project host</a>
+          </div>
+        </article>
+        <article class="card project-card">
+          <img class="project-thumbnail" src="img/projects/smart-traffic.webp" alt="" width="960" height="540" loading="lazy" decoding="async">
+          <p class="meta">2015–2016</p>
+          <h3>Smart Traffic Management System using Raspberry Pi</h3>
+          <div class="project-links">
+            <a aria-disabled="true">GitHub</a>
+            <a aria-disabled="true">Project host</a>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="section" id="experience">
+      <h2>Experience</h2>
+      <article class="timeline-entry">
+        <header class="timeline-header">
+          <div class="timeline-title">
+            <h3>Caterpillar India</h3>
+            <p class="role">Data Scientist</p>
+          </div>
+          <p class="meta timeline-meta">Oct 2022 - Present<span>Bangalore KA, India</span></p>
+        </header>
+        <ul>
+          <li>Applied statistical clustering and anomaly detection to Automated Fault Code (AFC) Prioritized Service Events (PSE), improving recommendation accuracy and contributing to $15M in Closed Won revenue.</li>
+          <li>Built machine-learning pipelines using regression and neural networks to derive insights for Condition Monitoring and perform Customer Value Agreement (CVA) incremental analysis supporting regional service expansion.</li>
+          <li>Engineered incremental-refresh strategies across dbt models and Power BI semantic models, reducing Snowflake computing costs by 35% and daily dataset refresh times by 50%.</li>
+          <li>Partnered with cross-functional leadership to design and implement the enterprise Target Setting Dashboard, integrating Power BI, Power Apps, and Power Automate to support data-driven performance management.</li>
+          <li>Designed New Product Introduction (NPI) reports to monitor post-launch performance metrics and operational readiness across distribution channels.</li>
+          <li>Developed enterprise-grade Power BI documentation covering KPI definitions, data lineage, DAX logic, row-level security, and pipeline architecture, improving maintainability and onboarding.</li>
+          <li>Collaborated with global teams to integrate data sources and develop analytical solutions supporting operational and commercial decision-making.</li>
         </ul>
+      </article>
+      <article class="timeline-entry">
+        <header class="timeline-header">
+          <div class="timeline-title">
+            <h3>Caterpillar</h3>
+            <p class="role">Data Scientist</p>
+          </div>
+          <p class="meta timeline-meta">Mar 2021 - Jul 2022<span>Peoria IL, USA</span></p>
+        </header>
+        <ul>
+          <li>Developed data-driven analytics and machine-learning solutions for RAM Premium, including anomaly detection capabilities for monitoring critical product parameters and supporting proactive asset alerts.</li>
+          <li>Built ML anomaly-detection models to monitor critical product parameters, improving asset product efficiency by 41% and enabling proactive user alerts.</li>
+          <li>Built scalable real-time data pipelines using Azure InfluxDB and REST APIs, together with Power BI dashboards, to track rental-product movement and prevent $1.2M in annual revenue losses from untracked assets.</li>
+          <li>Redesigned real-time data pipelines using Spark, parallel processing, and table partitioning, reducing notification latency from 1 hour to 12 minutes.</li>
+          <li>Designed and executed A/B testing plans for new commercial recommendation features on Caterpillar web platforms.</li>
+        </ul>
+      </article>
+      <article class="timeline-entry">
+        <header class="timeline-header">
+          <div class="timeline-title">
+            <h3>Marlabs, Inc</h3>
+            <p class="role">Data Scientist</p>
+          </div>
+          <p class="meta timeline-meta">Feb 2020 - Feb 2021<span>Piscataway NJ, USA</span></p>
+        </header>
+        <ul>
+          <li>Built Facebook Prophet time-series models achieving &gt;87% accuracy for customer-traffic forecasting and delivered executive-facing Power BI dashboards.</li>
+          <li>Migrated machine-learning pipelines to AWS, reducing model inference time by 20%.</li>
+          <li>Partnered with business stakeholders to transform raw transaction data into actionable customer-behavior analytics.</li>
+          <li>Deployed, automated and maintained ETL/ML pipelines in existing Hadoop ecosystem for a client.</li>
+          <li>Routinely communicated development status and improvement plans to senior management.</li>
+        </ul>
+      </article>
+      <article class="timeline-entry">
+        <header class="timeline-header">
+          <div class="timeline-title">
+            <h3>Quality Theorem</h3>
+            <p class="role">Software Engineer</p>
+          </div>
+          <p class="meta timeline-meta">Jul 2019 - Jan 2020<span>Hamilton NJ, USA</span></p>
+        </header>
+        <ul>
+          <li>Engineered an automated NLP chatbot for an e-commerce client, utilizing sentiment analysis on product reviews to boost customer satisfaction metrics significantly.</li>
+          <li>Streamlined data mining processes across customer transaction datasets, cutting insight inference time by 20%.</li>
+          <li>Built predictive data mining models to forecast new product demand and sales with 95% accuracy.</li>
+          <li>Deployed automated chatbot and ML pipelines using Apache Oozie to streamline operational workflows and support client decision-making.</li>
+        </ul>
+      </article>
+      <article class="timeline-entry">
+        <header class="timeline-header">
+          <div class="timeline-title">
+            <h3>Havenow Foodtech</h3>
+            <p class="role">Data Scientist</p>
+          </div>
+          <p class="meta timeline-meta">May 2016 - Jul 2017<span>Hubballi KA, India</span></p>
+        </header>
+        <ul>
+          <li>Designed and deployed a real-time machine learning recommendation engine, driving enhanced user engagement and a 51% increase in platform sales.</li>
+          <li>Constructed scalable ETL pipelines in PostgreSQL to extract customer transaction data and engineered high-impact predictive features.</li>
+          <li>Applied statistical modeling and behavioral analytics to deliver personalized web and mobile product recommendations.</li>
+        </ul>
+      </article>
+      <article class="timeline-entry">
+        <header class="timeline-header">
+          <div class="timeline-title">
+            <h3>KLE Technological University, BVB Campus</h3>
+            <p class="role">Research Assistant – Data Science</p>
+          </div>
+          <p class="meta timeline-meta">May 2015 - May 2016<span>Hubballi KA, India</span></p>
+        </header>
+        <ul>
+          <li>Developed and deployed a real-time Computer Vision model for the Transport Department (Govt. of India) to perform automatic vehicle registration plate detection on live video feeds.</li>
+          <li>Achieved an 18% performance improvement over the existing legacy system, contributing to a 25% reduction in traffic violations.</li>
+          <li>Structured, annotated, and processed raw government video feeds to build high-accuracy object detection training pipelines.</li>
+        </ul>
+      </article>
+    </section>
+    <section class="section" id="skills">
+      <h2>Technical skills</h2>
+      <div class="grid">
+        <article class="card"><h3>Machine Learning &amp; Statistics</h3><p>Python, scikit-learn, XGBoost, Prophet, pandas, and NumPy. Feature engineering, risk classification, time-series forecasting, recommender systems, clustering, and A/B testing.</p></article>
+        <article class="card"><h3>Deep Learning &amp; Applied AI</h3><p>TensorFlow and TensorFlow Lite. Live-video object detection, image annotation, neural style transfer, neural networks for condition monitoring, and NLP for chatbots and sentiment analysis.</p></article>
+        <article class="card"><h3>Data Engineering &amp; Warehousing</h3><p>SQL, Spark, Hadoop, Snowflake, dbt, PostgreSQL, and InfluxDB. Real-time ETL/ELT, incremental refresh, parallel processing, and table partitioning.</p></article>
+        <article class="card"><h3>Cloud &amp; Software Engineering</h3><p>AWS, Azure, Azure DevOps, Docker, Git, GitHub, Linux, macOS, Windows, and REST APIs. ML pipeline migration and workflow automation with Apache Oozie.</p></article>
+        <article class="card"><h3>Industrial &amp; Predictive Analytics</h3><p>Asset and condition monitoring, fault-code prioritization, anomaly detection on equipment telemetry, and proactive service alerts.</p></article>
+        <article class="card"><h3>Visualization &amp; Business Intelligence</h3><p>Power BI, Tableau, Folium, Power Apps, and Power Automate. DAX, semantic modeling, row-level security, KPI definitions, and data lineage documentation.</p></article>
       </div>
-    </div>
-  </nav>
-  <!--/ Nav End /-->
-
-  <!--/ Front Page Start /-->
-  <div id="home" class="intro route bg-image" style="background-image: url(img/intro-bg.jpg)">
-    <div class="overlay-itro"></div>
-    <div class="intro-content display-table">
-      <div class="table-cell">
-        <div class="container">
-          <!--<p class="display-6 color-d">Hello, world!</p>-->
-          <h1 class="intro-title mb-4">I am Shubham Mahalank</h1>
-          <p class="intro-subtitle"><span class="text-slider-items">Data Scientist</span><strong class="text-slider"></strong></p>
-          <!-- <p class="pt-3"><a class="btn btn-primary btn js-scroll px-4" href="#about" role="button">Learn More</a></p> -->
-        </div>
-      </div>
-    </div>
-  </div>
-  <!--/ Front Page End /-->
-
-  <!--About Section Start  -->
-  <section id="about" class="about-mf sect-pt4 route">
-    <div class="container">
-      <div class="row">
-        <div class="col-sm-12">
-          <div class="box-shadow-full">
-            <div class="row">
-              <div class="col-md-6">
-                <div class="row">
-                  <div class="col-sm-6 col-md-9">
-                    <div class="about-img">
-                      <img src="img/testimonial-2.jpeg" class="img-fluid rounded b-shadow-a" alt="">
-                    </div>
-                  </div>
-                  <div class="col-sm-6 col-md-6">
-                  </div>
-                  <div class="about-info" style="margin:10px 20px">
-                      <p><span class="title-s">Name: </span> <span>Shubham Mahalank</span></p>
-                      <p><span class="title-s">Profile: </span> <span>Data Scientist</span></p>
-                      <p><a href="mailto:shubhammahalank@gmail.com?Subject="><span class="title-s">Email: </span> <span style="color: blue">shubhammahalank@gmail.com</span></a></p>
-                      <!-- <p><span class="title-s">Phone: </span> <span>+1 (862) 872-0251</span></p> -->
-                  </div>
-                </div>
-
-              </div>
-                <div class="col-md-6">
-                  <div class="title-box-2 pt-4 pt-md-0">
-                    <h5 class="title-left">
-                      About me
-                    </h5>
-                  </div>
-                  <div class="more-info">
-                    <p class="lead">
-                    	Data Scientist at Caterpillar with 6+ years of experience across the US and India, delivering machine learning,
-                        statistical analytics, data engineering, and industrial analytics solutions. Experience spanning asset monitoring, anomaly
-                        detection, fault-code analytics, Condition Monitoring, predictive modeling, and real-time data pipelines, with hands-on
-                        expertise in Python, SQL, Snowflake, Azure, and machine-learning methods. Contributed to Caterpillar initiatives including
-                        Automated Fault Code (AFC) Prioritized Service Events (PSE), Customer Value Agreements (CVA), RAM Premium and New
-                        Product Implementation (NPI), with demonstrated impact including $15M in Closed Won revenue and $1.2M in annual loss
-                        avoidance. Experienced working with global cross-functional teams to translate equipment and business data into
-                        actionable solutions.
-                    </p>
-                  </div>
-                  <div class="socials">
-                    <ul>
-                      <li><a href="https://shubham-resume-72.firebaseapp.com/shubham-resume-72.pdf" target="blank"><span class="button button-a button-rouded">Resume</span></a></li>
-                      <li><a href="https://www.kaggle.com/shubhammahalank" target="blank"><span class="button button-a button-rouded">Kaggle</span></a></li>
-                      </br></br>
-                      <li><a href="https://www.linkedin.com/in/shubhammahalank/" target="blank"><span class="ico-circle"><i class="ion-social-linkedin"></i></span></a></li>
-                      <li><a href="https://github.com/shubhammahalank" target="blank"><span class="ico-circle"><i class="ion-social-github"></i></span></a></li>
-                      <li><a href="https://scholar.google.com/citations?user=rwENcusAAAAJ&hl=en" target="blank"><span class="ico-circle"><i class="ion-erlenmeyer-flask"></i></span></a></li>
-                      <li><a href="https://twitter.com/shubhammahalank?lang=en" target="blank"><span class="ico-circle"><i class="ion-social-twitter"></i></span></a></li>
-                      <li><a href="https://www.instagram.com/shubham_mahalank/" target="blank"><span class="ico-circle"><i class="ion-social-instagram"></i></span></a></li>
-                      <li><a href="https://www.facebook.com/shubhammahalank07/" target="blank"><span class="ico-circle"><i class="ion-social-facebook"></i></span></a></li>
-
-
-                      
-                     
-                     
-
-                    </ul>
-                  </div>
-                </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-  <!--About Section End  -->
-  
-  <!--Skills Section Start  -->
-  <section id="skills" class="about-mf sect-pt4 route">
-    <div class="container">
-      <div class="row">
-        <div class="col-sm-12">
-          <div class="box-shadow-full">
-            <div class="row">
-              <div class="col-md-6">
-                <div class="row">
-                  <div class="col-sm-6 col-md-9">
-                  </div>
-                </div>
-                <div class="skill-mf">
-                    <div class="title-box-2 pt-4 pt-md-0">
-                        <h5 class="title-left">
-                          Skillset
-                        </h5>
-                      </div>
-                      <div class="title-box-1 pt-1 pt-md-0">
-                          <h5 class="title-middle">
-                            Languages
-                          </h5>
-                        </div>
-                  <span>Python</span> <span class="pull-right">85%</span>
-                  <div class="progress">
-                    <div class="progress-bar" role="progressbar" style="width: 85%;" aria-valuenow="85" aria-valuemin="0"
-                      aria-valuemax="100"></div>
-                  </div>
-                  <span>SQL</span> <span class="pull-right">90%</span>
-                  <div class="progress">
-                    <div class="progress-bar" role="progressbar" style="width: 90%" aria-valuenow="90" aria-valuemin="0"
-                      aria-valuemax="100"></div>
-                  </div>
-                  <span>Power BI</span> <span class="pull-right">90%</span>
-                  <div class="progress">
-                    <div class="progress-bar" role="progressbar" style="width: 90%" aria-valuenow="90" aria-valuemin="0"
-                      aria-valuemax="100"></div>
-                  </div>
-                  <span>AI / ML</span> <span class="pull-right">80%</span>
-                  <div class="progress">
-                    <div class="progress-bar" role="progressbar" style="width: 80%" aria-valuenow="80" aria-valuemin="0"
-                      aria-valuemax="100"></div>
-                  </div>
-                </div>
-              </div>
-                <div class="col-md-6">
-                  <div class="title-box-1 pt-1 pt-md-0">
-                    <h5 class="title-middle">
-                      <b>Tools and Frameworks</b>
-                    </h5>
-                  </div>
-                  <div class="more-info">
-                    <p class="lead">
-                        <ul style="list-style-type:circle;">
-                            <li><b>Machine Learning & Statistical Analytics</b> - Python, Scikit-learn, Pandas, NumPy, Statistical Modeling, Regression,
-                                Neural Networks, Clustering, Anomaly Detection, Time-Series Forecasting, A/B Testing</li>
-                            <li><b>Industrial & Predictive Analytics</b> - Condition Monitoring, Asset Monitoring, Fault-Code Analytics, Predictive Analytics,
-                                Machine Learning, RAM Premium Analytics (deprecated)</li>
-                            <li><b>Data Engineering & Warehousing</b> - SQL, Snowflake, dbt, Data Pipelines, ETL/ELT, Incremental Refresh, Spark</li>
-                            <li><b>Cloud & Development</b> - Azure, AWS, Git, GitHub, Azure DevOps, Docker, Linux, REST APIs</li>
-                            <li><b>Visualization & Business Intelligence</b> - Power BI, Advanced DAX, Semantic Modeling, Tableau, Power Apps, Power Automate</li>
-<!--                            <li><b>Python</b> - NumPy, Pandas, SciPy, Scikit-learn, SpaCy, NLTK, OpenCV, Beautifulsoup4, PySpark</li>-->
-<!--                            <li><b>Python (Visualization)</b> - Matplotlib, Seaborn, Plotly, Folium, Streamlit</li>-->
-<!--                            <li><b>Machine Learning</b> - Linear and Non-Linear Regression, Logistic Regression, KNN, SVM, Decision Tree, Random Forest, AdaBoost, -->
-<!--                            Gradient Boost, XgBoost, K-Means, CART, Neural Network, Naïve Bayes</li>-->
-<!--                            <li><b>Deep Learning</b> - Tensorflow, Keras</li>-->
-<!--                            <li><b>Statistics</b> - Hypothesis Test, T-Test, PCA, Monte Carlo Simulation, A/B Testing, ARIMA, ANOVA, Chi-Square</li>-->
-<!--                            <li><b>SQL</b> - MySQL, PostgreSQL, Snowflake, SQLite</li>-->
-<!--                            <li><b>NoSQL</b> - Cassandra, MongoDB</li>-->
-<!--                            <li><b>Big Data</b> - Spark (SparkSQL, SparkML), Hadoop (HDFS, MapReduce)</li>-->
-<!--                            <li><b>Microsoft Power Platform</b> - BI, Apps, Automate</li>-->
-<!--                            <li><b>Tableau</b></li>-->
-<!--                            <li><b>AWS</b> - EC2, S3, RDS, DynamoDB, SageMaker</li>-->
-<!--                            <li><b>Containers</b> - Dockers, Kubernetes</li>-->
-<!--                            <li><b>Project Management</b> - Agile and Scrum, Git, DevOps, Jenkins</li>-->
-                          </ul>
-                    </p>
-                  </div>
-                  <div class="title-box-1 pt-1 pt-md-0">
-                    <h5 class="title-middle">
-                      <b>Operating Systems</b>
-                    </h5>
-                  </div>
-                  <div class="more-info">
-                    <p class="lead">
-                        <ul style="list-style-type:circle;">
-                            <li>Linux (Redhat, CentOS, Ubuntu)</li>
-                            <li>MacOS</li>
-                            <li>Windows</li>
-                          </ul>
-                    </p>
-                  </div>
-                  <!-- <div class="socials">
-                    <ul>
-                      <li><a href="https://www.linkedin.com/in/shubhammahalank/" target="blank"><span class="ico-circle"><i class="ion-social-linkedin"></i></span></a></li>
-                      <li><a href="https://github.com/shubhammahalank" target="blank"><span class="ico-circle"><i class="ion-social-github"></i></span></a></li>
-                      <li><a href="https://www.researchgate.net/profile/Shubham_Mahalank" target="blank"><span class="ico-circle"><i class="ion-erlenmeyer-flask"></i></span></a></li>
-                      <li><a href="https://twitter.com/shubhammahalank?lang=en" target="blank"><span class="ico-circle"><i class="ion-social-twitter"></i></span></a></li>
-                      <li><a href="https://www.facebook.com/shubhammahalank07" target="blank"><span class="ico-circle"><i class="ion-social-facebook"></i></span></a></li> -->
-                      <!-- <li><a href="https://www.instagram.com/iamshubham_mahalank/?hl=en" target="blank"><span class="ico-circle"><i class="ion-social-instagram"></i></span></a></li> -->
-                     
-                     
-                     
-
-                    </ul>
-                  </div>
-                </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-  <!--Skills Section End  -->
-
-  <!-- To describe number of achievements and all -->
-  <div class="section-counter paralax-mf bg-image" style="background-image: url(img/counters-bg.jpg)">
-      <div class="overlay-mf"></div>
-      <div class="container">
-        <div class="row">
-          <div class="col-sm-3 col-lg-3">
-            <div class="counter-box pt-4 pt-md-0">
-              <div class="counter-ico">
-                <span class="ico-circle"><i class="ion-ios-calendar-outline"></i></span>
-              </div>
-              <div class="counter-num">
-                <p class="counter">8</p>
-                <span class="counter-text">YEARS OF EXPERIENCE</span>
-              </div>
-            </div>
-          </div>
-          <div class="col-sm-3 col-lg-3">
-              <div class="counter-box">
-                  <div class="counter-ico">
-                    <span class="ico-circle"><i class="ion-checkmark-round"></i></span>
-                  </div>
-                  <div class="counter-num">
-                    <p class="counter">18</p>
-                    <span class="counter-text">PROJECTS</span>
-                  </div>
-                </div>
-          </div>
-          <div class="col-sm-3 col-lg-3">
-            <div class="counter-box pt-4 pt-md-0">
-              <div class="counter-ico">
-                <span class="ico-circle"><i class="ion-erlenmeyer-flask"></i></span>
-              </div>
-              <div class="counter-num">
-                <p class="counter">8</p>
-                <span class="counter-text">INTERNATIONAL RESEARCH PUBLICATIONS</span>
-              </div>
-            </div>
-          </div>
-          <div class="col-sm-3 col-lg-3">
-              <div class="counter-box pt-4 pt-md-0">
-                <div class="counter-ico">
-                  <span class="ico-circle"><i class="ion-ios-people"></i></span>
-                </div>
-                <div class="counter-num">
-                  <p class="counter">205</p>
-                  <span class="counter-text">CITATIONS</span>
-                </div>
-              </div>
-            </div>
-        </div>
-      </div>
-    </div>
-
-  <!--Experience Section Start  -->
-  <section id="experience" class="about-mf sect-pt4 route">
-      <div class="container">
-        <div class="row">
-          <div class="col-sm-12">
-            <div class="box-shadow-full">
-              <div class="row">
-                <div class="col-md-12">
-                  <div class="row">
-                    <div class="col-sm-6 col-md-9">
-                    </div>
-                  </div>
-                  <div class="skill-mf">
-                    <div class="title-box-2 pt-4 pt-md-0">
-                      <h5 class="title-left">
-                        Experience
-                      </h5>
-                    </div>
-                    <div class="title-box-1 pt-1 pt-md-0">
-                    </div>
-                    <p><span><h5 class="title-middle">Caterpillar India</h5>Data Scientist</span> <span class="pull-right">Oct 2022 - Present</span></br><span class="pull-right">Bangalore KA, India</span></p>
-                    <div class="more-info">
-                      <p class="lead">
-                          <ul style="list-style-type:circle;">
-<!--                          		<div><b>Description:</b></div>-->
-<!--                                <div>Lead analytics and machine learning initiatives for global equipment strategies, designing enterprise target-setting dashboards,-->
-<!--                                optimizing compute performance (35% cost reduction), and delivering ML-driven predictive models that directly generated $15M in Closed Won -->
-<!--                                revenue.</div>-->
-<!--                                <br>-->
-<!--                          		<div><b>Responsibilities:</b></div>-->
-                          		<li>Applied statistical clustering and anomaly detection to Automated Fault Code (AFC) Prioritized Service Events (PSE),
-                                improving recommendation accuracy and contributing to $15M in Closed Won revenue.</li>
-                                <li>Built machine-learning pipelines using regression and neural networks to derive insights for Condition Monitoring and
-                                perform Customer Value Agreement (CVA) incremental analysis supporting regional service expansion.</li>
-                                <li>DEngineered incremental-refresh strategies across dbt models and Power BI semantic models, reducing Snowflake
-                                computing costs by 35% and daily dataset refresh times by 50%.</li>
-                                <li>Partnered with cross-functional leadership to design and implement the enterprise Target Setting Dashboard,
-                                integrating Power BI, Power Apps, and Power Automate to support data-driven performance management.</li>
-                                <li>Designed New Product Introduction (NPI) reports to monitor post-launch performance metrics and operational
-                                readiness across distribution channels.</li>
-                                <li>Developed enterprise-grade Power BI documentation covering KPI definitions, data lineage, DAX logic, row-level
-                                security, and pipeline architecture, improving maintainability and onboarding.</li>
-                                <li>Collaborated with global teams to integrate data sources and develop analytical solutions supporting operational and
-                                commercial decision-making.</li>
-                            </ul>
-                      </p>
-                    </div>
-                    <br>
-                    <p><span><h5 class="title-middle">Caterpillar</h5>Data Scientist</span> <span class="pull-right">Mar 2021 - Jul 2022</span></br><span class="pull-right">Peoria IL, USA</span></p>
-                    <div class="more-info">
-                      <p class="lead">
-                          <ul style="list-style-type:circle;">
-<!--                          		<div><b>Description:</b></div>-->
-<!--                          		<div>Architected real-time data pipelines and predictive asset-monitoring models across cloud environments (Azure, Power BI), -->
-<!--                                preventing $1.2M in annual loss avoidance and reducing real-time notification latency from 1 hour to 12 minutes.</div>-->
-<!--                          		<br>-->
-<!--                          		<div><b>Responsibilities:</b></div>-->
-                                <li>Developed data-driven analytics and machine-learning solutions for RAM Premium, including anomaly detection
-                                capabilities for monitoring critical product parameters and supporting proactive asset alerts.</li>
-                                <li>Built ML anomaly-detection models to monitor critical product parameters, improving asset product efficiency by 41%
-                                and enabling proactive user alerts.</li>
-                                <li>Built scalable real-time data pipelines using Azure InfluxDB and REST APIs, together with Power BI dashboards, to track
-                                rental-product movement and prevent $1.2M in annual revenue losses from untracked assets.</li>
-                                <li>Redesigned real-time data pipelines using Spark, parallel processing, and table partitioning, reducing notification
-                                latency from 1 hour to 12 minutes.</li>
-                                <li>Designed and executed A/B testing plans for new commercial recommendation features on Caterpillar web platforms.</li>
-                            </ul>
-                      </p>
-                    </div>
-                    <br>
-                    <p><span><h5 class="title-middle">Marlabs, Inc</h5>Data Scientist</span> <span class="pull-right">Feb 2020 - Feb 2021</span></br><span class="pull-right">Piscataway NJ, USA</span></p>
-                    <div class="more-info">
-                      <p class="lead">
-                          <ul style="list-style-type:circle;">
-<!--                          		<br>-->
-<!--                          		<div><b>Description:</b></div>-->
-<!--                              <div>Built time-series forecasting models (>87% accuracy) on AWS to predict customer traffic patterns and delivered executive Power BI reporting modules for hospitality stakeholders.</div>-->
-<!--                              <br>-->
-<!--                          		<div><b>Responsibilities:</b></div>-->
-                          		    <li>Built Facebook Prophet time-series models achieving >87% accuracy for customer-traffic forecasting and delivered
-                                    executive-facing Power BI dashboards.</li>
-                                    <li>Migrated machine-learning pipelines to AWS, reducing model inference time by 20%.</li>
-                                    <li>Partnered with business stakeholders to transform raw transaction data into actionable customer-behavior analytics.</li>
-                                    <li>Deployed, automated and maintained ETL/ML pipelines in existing Hadoop ecosystem for a client.</li>
-                                    <li>Routinely communicated development status and improvement plans to senior management.</li>
-                            </ul>
-                      </p>
-                    </div>
-                    <br>
-                    <p><span><h5 class="title-middle">Quality Theorem</h5>Software Engineer</span> <span class="pull-right">Jul 2019 - Jan 2020</span></br><span class="pull-right">Hamilton NJ, USA</span></p>
-                    <div class="more-info">
-                      <p class="lead">
-                          <ul style="list-style-type:circle;">
-<!--                          		<br>-->
-<!--                          		<div><b>Description:</b></div>-->
-<!--                          		<div>Quality Theorem is an Information Technology Service Company headquartered in New Jersey, USA. The Data Science and Analytics team at Quality Theorem aims at providing smart and innovative models to the clients. The main goal of the project was to build a chatbot for customer support and also understand the text from reviews to perform Named-Entity Analysis, Sentiment Analysis and Summarizer using Natural Language Processing.</div>-->
-<!--                          		<br>-->
-<!--                          		<div><b>Responsibilities:</b></div>-->
-                                <li>Engineered an automated NLP chatbot for an e-commerce client, utilizing sentiment analysis on product reviews to boost customer satisfaction metrics significantly.</li>
-                                <li>Streamlined data mining processes across customer transaction datasets, cutting insight inference time by 20%.</li>
-                                <li>Built predictive data mining models to forecast new product demand and sales with 95% accuracy.</li>
-                                <li>Deployed automated chatbot and ML pipelines using Apache Oozie to streamline operational workflows and support client decision-making.</li>
-                            </ul>
-                      </p>
-                    </div>
-                    <br>
-                    <p><span><h5 class="title-middle">Havenow Foodtech</h5>Data Scientist</span> <span class="pull-right">May 2016 - Jul 2017</span></br><span class="pull-right">Hubballi KA, India</span></p>
-                    <div class="more-info">
-                      <p class="lead">
-                          <ul style="list-style-type:circle;">
-<!--                          		<br>-->
-<!--                          		<div><b>Description:</b></div>-->
-<!--                          		<div>The main objective of a project is to build recommendation system and predictive models to identify key products based on multiple factors and to offer solutions based on insights from data analysis. Customer information data was analyzed and predicted by applying machine learning algorithms and statistical methods.</div>-->
-<!--                          		<br>-->
-<!--                          		<div><b>Responsibilities:</b></div>-->
-                                <li>Designed and deployed a real-time machine learning recommendation engine, driving enhanced user engagement and a 51% increase in platform sales.</li>
-                                <li>Constructed scalable ETL pipelines in PostgreSQL to extract customer transaction data and engineered high-impact predictive features.</li>
-                                <li>Applied statistical modeling and behavioral analytics to deliver personalized web and mobile product recommendations.</li>
-                              </ul>
-                      </p>
-                    </div>
-                    <br>
-                    <p><span><h5 class="title-middle">KLE Technological University, BVB Campus</h5>Research Assistant – Data Science</span> <span class="pull-right">May 2015 - May 2016</span></br><span class="pull-right">Hubballi KA, India</span></p>
-                    <div class="more-info">
-                      <p class="lead">
-                          <ul style="list-style-type:circle;">
-<!--                          		<br>-->
-<!--                          		<div><b>Description:</b></div>-->
-<!--                          		<div>The main objective of a project is to improve the existing object detection model for Traffic Department to reduce traffic violations using Computer Vision. Also, develop novel algorithms to reduce traffic congestions in urban areas by controlling traffic signals using traffic density index.</div>-->
-<!--                          		<br>-->
-<!--                          		<div><b>Responsibilities:</b></div>-->
-                                <li>Developed and deployed a real-time Computer Vision model for the Transport Department (Govt. of India) to perform automatic vehicle registration plate detection on live video feeds.</li>
-                                <li>Achieved an 18% performance improvement over the existing legacy system, contributing to a 25% reduction in traffic violations.</li> 
-                                <li>Structured, annotated, and processed raw government video feeds to build high-accuracy object detection training pipelines.</li> 
-                            </ul>
-                      </p>
-                      <br>
-                    </div>
-                  </div>
-                </div>
-
-                  </div>
-              </div>
-            </div>
-          </div>
-        </div>
+      <h3 class="skills-focus-heading">Portfolio project focus</h3>
+      <div class="grid">
+        <article class="card">
+          <h4>GPU Inference &amp; LLM Serving</h4>
+          <p>CUDA kernel fusion, TensorRT FP16 and INT8 inference, vLLM serving, and latency and throughput benchmarking</p>
+        </article>
+        <article class="card">
+          <h4>Distributed Training &amp; On-Device ML</h4>
+          <p>Multi-GPU training, checkpoint recovery, reproducible vision pipelines, Core ML deployment, and on-device LLM quantization</p>
+        </article>
+        <article class="card">
+          <h4>Model Evaluation &amp; Ranking</h4>
+          <p>Two-stage retrieval and ranking, RAG evaluation gates, leakage-safe forecasting backtests, and confidence calibration with abstention</p>
+        </article>
+        <article class="card">
+          <h4>Production ML Reliability</h4>
+          <p>Model drift detection, canary releases and rollback, training–serving feature parity, and event-time replay for streaming anomaly detection</p>
+        </article>
       </div>
     </section>
-  <!--Experience Section End  -->
-
-   <!--Education Section Start  -->
-   <section id="education" class="about-mf sect-pt4 route">
-    <div class="container">
-      <div class="row">
-        <div class="col-sm-12">
-          <div class="box-shadow-full">
-            <div class="row">
-              <div class="col-md-12">
-                <div class="row">
-                  <div class="col-sm-6 col-md-9">
-                  </div>
-                </div>
-                <div class="skill-mf">
-                  <div class="title-box-2 pt-4 pt-md-0">
-                    <h5 class="title-left">
-                      Education
-                    </h5>
-                  </div>
-                  <div class="title-box-1 pt-1 pt-md-0">
-                  </div>
-                  <p><span><h5 class="title-middle">Udacity Institute of AI and Technology</h5>Master of Science in Artificial Intelligence</span> <span class="pull-right">Sep 2025 - Apr 2027 (Expected)</span></br><span class="pull-right">Online</span></p>
-                  <div class="more-info">
-                    <p class="lead">
-                        <ul style="list-style-type:circle;">
-                            <li><b>Coursework:</b> Machine Learning DevOps, Deep Learning, Artificial Intelligence, Computer Vision, 
-                              Natural Language Processing, Generative AI, Agentic AI</li>
-                            <!-- <li>Languages and Tools used: Embedded C, Raspberry Pi, Pressure Sensors</li> -->
-                          </ul>
-                    </p>
-                  </div>
-                  <p><span><h5 class="title-middle">New York University</h5>Master of Science in Computer Engineering</span> <span class="pull-right">Sep 2017 - Dec 2019</span></br><span class="pull-right">New York NY, USA</span></p>
-                  <div class="more-info">
-                    <p class="lead">
-                        <ul style="list-style-type:circle;">
-                            <li><b>Coursework:</b> Applied Matrix Theory, Sensor-Based Robotics, Data Structures and Algorithms, Digital Signal Processing Lab, Systems Engineering, Probability and Stochastic Processes</li>
-                            <!-- <li>Languages and Tools used: Embedded C, Raspberry Pi, Pressure Sensors</li> -->
-                          </ul>
-                    </p>
-                  </div>
-                  <p><span><h5 class="title-middle">B. V. B. College of Engineering and Technology</h5>Bachelor of Engineering in Electronics & Communication</span> <span class="pull-right">Sep 2012 - May 2016</span></br><span class="pull-right">Hubli KA, India</span></p>
-                  <div class="more-info">
-                    <p class="lead">
-                        <ul style="list-style-type:circle;">
-                            <li><b>Coursework:</b> Linear Algebra, Single and Multivariate Calculus, Statistics and Probability, </br>Internet of Things (IoT), Control Systems, Automotive Electronics, Operating Systems, Computer Communication Networks</li>
-                            <!-- <li>Languages and Tools used: Embedded C, Raspberry Pi, Pressure Sensors</li> -->
-                          </ul>
-                    </p>
-                  </div>
-                  </div>
-                </div>
-              </div>
-
-                </div>
-            </div>
+    <section class="section" id="publications">
+      <h2>Publications</h2>
+      <ul class="records">
+        <li><h3><a href="https://ieeexplore.ieee.org/document/7860147">Non Functional Requirement Analysis for IoT based Smart Traffic Management System</a></h3><p>International Conference on Computing, Communication, Control and Automation (ICCUBEA 2016), Pune, India · Aug 2016</p></li>
+        <li><h3><a href="https://ieeexplore.ieee.org/document/7860146">IoT based Smart City Traffic Alert System Design</a></h3><p>International Conference on Computing, Communication, Control and Automation (ICCUBEA 2016), Pune, India · Aug 2016</p></li>
+        <li><h3><a href="https://ieeexplore.ieee.org/document/7569528">Design Space Exploration for IoT based Traffic Density Indication System</a></h3><p>International Conference on Recent Trends in Information Technology (ICRTIT 2016), Chennai, India · Apr 2016</p></li>
+        <li><h3><a href="https://ieeexplore.ieee.org/document/7570909">Device to Device Interaction Analysis in IoT based Smart Traffic Management System</a></h3><p>IEEE Symposium on Colossal Data Analysis and Networking (CDAN ’16), Indore, India · Mar 2016</p></li>
+        <li><h3><a href="https://ieeexplore.ieee.org/document/7570887">App Controlled: Cloud Service Oriented Smart City Traffic Management</a></h3><p>IEEE Symposium on Colossal Data Analysis and Networking (CDAN ’16), Indore, India · Mar 2016</p></li>
+        <li><h3><a href="https://ieeexplore.ieee.org/document/7860146">IoT Enabled Innovative Traffic Monitoring Architecture for Smart City</a></h3><p>International IEEE India Conference (INDICON 2016), IISc, India · Dec 2015</p></li>
+        <li><h3><a href="https://ieeexplore.ieee.org/document/7380573">Evolution of IoT in Smart Vehicles: An Overview</a></h3><p>International Conference on Green Computing and Internet of Things (ICGCIoT 2016), Delhi, India · Oct 2015</p></li>
+        <li><h3><a href="http://www.krishisanskriti.org/vol_image/21Jan201604012870%20%20%20%20%20%20%20SHUBHAM%20MAHALANK%20%20%20%20%20%20%20%20%20%201732-1735.pdf">Throttle Valve Control using Electromagnetic Regenerative Suspensions</a></h3><p>Journal of Basic and Applied Engineering Research · Oct 2015</p></li>
+      </ul>
+    </section>
+    <section class="section" id="education">
+      <h2>Education</h2>
+      <article class="timeline-entry">
+        <header class="timeline-header">
+          <div class="timeline-title">
+            <h3>Udacity Institute of AI and Technology</h3>
+            <p class="role">Master of Science in Artificial Intelligence</p>
           </div>
-        </div>
-      </div>
-    </div>
-  </section>
-   <!--Education Section End  -->
-
-    <!--Projects Section Start  -->
-    <section id="projects" class="about-mf sect-pt4 route">
-      <div class="container">
-        <div class="row">
-          <div class="col-sm-12">
-            <div class="box-shadow-full">
-              <div class="row">
-                <div class="col-md-12">
-                  <div class="row">
-                    <div class="col-sm-6 col-md-9">
-                    </div>
-                  </div>
-                  <div class="skill-mf">
-                    <div class="title-box-2 pt-4 pt-md-0">
-                      <h5 class="title-left">
-                        Projects
-                      </h5>
-                    </div>
-                    <div class="title-box-1 pt-1 pt-md-0">
-                    </div>
-                     <p><span><h5>Movie Recommendation System using Spark</h5>Jul 2019 - Sep 2019 | New York NY, USA</span></p>
-                      <ul style="list-style-type:circle;">
-                        <li>Transformed raw data into PostgreSQL with custom made ETL application to prepare data for Machine Learning.</li>
-                        <li>Formulated a model to recommend movies to a million users depending on their subscription and ratings.</li>
-                        <li>Visualized the data using MDS technique and created a dissimilarity matrix to observe user clusters.</li>
-                        
-                      </ul>
-                    <p><span><h5>Life Insurance Assessment and Analysis</h5>Mar 2019 - May 2019 | New York NY, USA</span></p>
-                      <ul style="list-style-type:circle;">
-                        <li>Developed a predictive model to accurately classify risk using an automated approach using XGBoost.</li>
-                        <li>The model improved the buying rate of insurance by easing the application process by 30 % through automation.</li>
-                      </ul>
-                    <p><span><h5>The Battle of Neighborhoods</h5>Mar 2019 - May 2019 | New York NY, USA</span></p>
-                      <ul style="list-style-type:circle;">
-                        <li>Designed a comparative analysis model by using location data provided by Foursquare by RESTful API calls.</li>
-                        <li>Employed K-means clustering technique to determine the best suitable location to open a restaurant in New York City.</li>
-                        <li>Finally used Folium Library to create maps of geospatial data for data visualization.</li>
-                      </ul>
-                    <p><span><h5>Android Application for Neural Artistic Style Transfer</h5>Sep 2018 - Dec 2018 | New York NY, USA</span></p>
-                      <ul style="list-style-type:circle;">
-                        <li>Developed a server-based application for Neural Artistic Style Transfer using Tensorflow.</li>
-                        <li>Optimized style transfer implementation deployed on a server using TFLite.</li>
-                        <li>Developed an android application for the style transfer of real-time photos using Android Studio.</li>
-                      </ul>
-                    <p><span><h5>Sound-sensing Navigating Robot</h5>Jan 2018 - May 2018 | New York NY, USA</span></p>
-                      <ul style="list-style-type:circle;">
-                        <li>Designed and developed 4WD navigating robot based on sound-sensitivity.</li>
-                        <li>Further implemented Obstacle Detection module and also Alternate Path Algorithm to drive through obstacles.</li>
-                      </ul>
-<!--                    <p><span><h5><a href="https://github.com/shubhammahalank/Crop_Recommendation_System" target="blank"><u>Crop Recommendation System</u></a></h5>Aug 2016 - Jul 2017 | Bangalore KA, India</span></p>-->
-                    <p><span><h5>Crop Recommendation System</h5>Aug 2016 - Jul 2017 | Bangalore KA, India</span></p>
-                      <ul style="list-style-type:circle;">
-                          <li>Designed a real-time recommendation system for farmers based on multiple linear regression; provided info about the most suitable crops for cultivation depending on forecasted weather and soil condition at a given location.</li>
-                          <li>Identified, measured and recommended improved strategies for better performance of the system.</li>
-                          <li>Analyzed and processed complex data sets using advanced querying, visualization and analytics tools.</li>
-                          <li>The designed model is expected to increase the crop yield at least by 27% in southern parts of India.</li>
-                      </ul>
-                      <p><span><h5>UAV i.e., Quadcopter with FPV for Agriculture Applications</h5>Aug 2016 - Jul 2017 | Bangalore KA, India</span></p>
-                      <ul style="list-style-type:circle;">
-                        <li>Designed a nonlinear controller for quadrotor and discussed the dynamically feasible trajectory.</li>
-                        <li>Developed a planning & control stack for 3D Quadrotor with the ability to generate and track trajectories through waypoints.</li>
-                        <li>Quadcopter with First Person View (FPV) technology for live Audio-Video Transmission.</li>
-                        <li>Real-Time Image Processing to determine crop quality.</li>
-                      </ul> 
-                      <p><span><h5>Smart Traffic Management System using Raspberry Pi</h5>Jun 2015 - May 2016 | Hubli KA, India</span></p>
-                      <ul style="list-style-type:circle;">
-                        <li>Designed and Created a model to detect traffic density in real time with the help of local traffic police.</li>
-                        <li>Developed a data acquisition model using ultrasonic sensors to sense traffic with the Raspberry Pi board as a controller.</li>
-                        <li>Designed and developed a Printed Circuit Board of data acquisition model using Eagle.</li>
-                        <li>Developed a traffic light switching system based on traffic density and implemented in a real-time scenario.</li>
-                      </ul>
-                  </div>
-                </div>
-
-                  </div>
-              </div>
-            </div>
+          <p class="meta timeline-meta">Sep 2025 - Apr 2027 (Expected)<span>Online</span></p>
+        </header>
+        <ul>
+          <li>Coursework: Machine Learning DevOps, Deep Learning, Artificial Intelligence, Computer Vision, Natural Language Processing, Generative AI, Agentic AI</li>
+        </ul>
+      </article>
+      <article class="timeline-entry">
+        <header class="timeline-header">
+          <div class="timeline-title">
+            <h3>New York University</h3>
+            <p class="role">Master of Science in Computer Engineering</p>
           </div>
-        </div>
+          <p class="meta timeline-meta">Sep 2017 - Dec 2019<span>New York NY, USA</span></p>
+        </header>
+        <ul>
+          <li>Coursework: Applied Matrix Theory, Sensor-Based Robotics, Data Structures and Algorithms, Digital Signal Processing Lab, Systems Engineering, Probability and Stochastic Processes</li>
+        </ul>
+      </article>
+      <article class="timeline-entry">
+        <header class="timeline-header">
+          <div class="timeline-title">
+            <h3>B. V. B. College of Engineering and Technology</h3>
+            <p class="role">Bachelor of Engineering in Electronics &amp; Communication</p>
+          </div>
+          <p class="meta timeline-meta">Sep 2012 - May 2016<span>Hubli KA, India</span></p>
+        </header>
+        <ul>
+          <li>Coursework: Linear Algebra, Single and Multivariate Calculus, Statistics and Probability, Internet of Things (IoT), Control Systems, Automotive Electronics, Operating Systems, Computer Communication Networks</li>
+        </ul>
+      </article>
+    </section>
+    <section class="section" id="certifications">
+      <h2 id="achievements">Certifications</h2>
+      <ul class="records">
+        <li><h3>Goethe-Zertifikat A2</h3><p>Goethe Institut · Nov 2026 (Expected)</p></li>
+        <li><h3>Goethe-Zertifikat A1: Start Deutsch 1</h3><p>Goethe Institut · Sep 2025</p></li>
+        <li><h3><a href="https://www.coursera.org/account/accomplishments/specialization/EGPZ26ZBYX9D">Deep Learning Specialization</a></h3><p>deeplearning.ai · Oct 2020</p></li>
+        <li><h3><a href="https://www.coursera.org/account/accomplishments/professional-cert/FU3B72R23475">IBM Data Science Professional Certificate</a></h3><p>IBM · Nov 2019</p></li>
+        <li><h3><a href="https://courses.edx.org/certificates/fbe02841897c4fbe8705668a6e84dc91">Applied Machine Learning</a></h3><p>Microsoft · Sep 2016</p></li>
+        <li><h3><a href="https://www.coursera.org/account/accomplishments/certificate/A66G68CRNMDD">Machine Learning</a></h3><p>Stanford University · Sep 2016</p></li>
+        <li><h3><a href="https://courses.edx.org/certificates/d65c5120b7734a3f8979239230fbbfa2">Programming with Python for Data Science</a></h3><p>Microsoft · Sep 2016</p></li>
+        <li><h3><a href="https://courses.edx.org/certificates/50ed09af509043eca8e6203efd5f16ee">Principles of Machine Learning</a></h3><p>Microsoft · Aug 2016</p></li>
+        <li><h3><a href="https://courses.edx.org/certificates/f9163ac8327d4cefa68a2d681d01e8ff">Enabling Technologies for Data Science and Analytics: The Internet of Things</a></h3><p>Columbia University · Apr 2016</p></li>
+        <li><h3><a href="https://courses.edx.org/certificates/0f7f7d0c613447a7bb9efbc04dff5f59">Machine Learning for Data Science and Analytics</a></h3><p>Columbia University · Mar 2016</p></li>
+        <li><h3><a href="img/Coursera_Certificate_v1-9741149382710.pdf">Image and Video Processing</a></h3><p>Duke University · Mar 2015</p></li>
+      </ul>
+    </section>
+    <section class="section" id="awards">
+      <h2>Awards and accomplishments</h2>
+      <ul class="records">
+        <li>
+          <h3>Excellence in Research Certificate</h3>
+          <p>Electronics Association, BVBCET · May 2016</p>
+          <p>Recognized for outstanding embedded systems research during the 2015–16 academic year.</p>
+        </li>
+        <li>
+          <h3><a href="https://openbadgepassport.com/app/badge/info/125836">International Internship on CAN Protocol with ARM Cortex M3</a></h3>
+          <p>Completed in July 2015.</p>
+        </li>
+        <li>
+          <h3>Global Immersion in Innovation &amp; Entrepreneurship</h3>
+          <p>University of Massachusetts Lowell · Jun 2014</p>
+          <p>Certified student exchange course on technology, innovation, and business development tools and techniques.</p>
+        </li>
+        <li>
+          <h3>Indo-US Robo League</h3>
+          <p>Robotics &amp; Computer Applications, Institute of USA, and Technophilia Systems · Mar 2014</p>
+          <p>Second runner-up.</p>
+        </li>
+        <li>
+          <h3>Certificate of Academic Excellence</h3>
+          <p>May 2012</p>
+          <p>Ranked first at the institution in the State Pre-University Examinations.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="section contact" id="contact">
+      <h2>Get in touch</h2>
+      <div class="profile-links">
+        <a class="button contact-icon" href="mailto:shubhammahalank@gmail.com" aria-label="Email me" title="Email me"><span class="fa fa-envelope" aria-hidden="true"></span></a>
+        <a class="button contact-icon" href="https://www.linkedin.com/in/shubhammahalank/" aria-label="LinkedIn" title="LinkedIn"><span class="fa fa-linkedin" aria-hidden="true"></span></a>
+        <a class="button contact-icon" href="https://github.com/shubhammahalank" aria-label="GitHub" title="GitHub"><span class="fa fa-github" aria-hidden="true"></span></a>
+        <a class="button contact-icon" href="https://www.kaggle.com/shubhammahalank" aria-label="Kaggle" title="Kaggle"><span class="kaggle-icon" aria-hidden="true">k</span></a>
       </div>
     </section>
-    <!--Projects Section End  -->
-
-    <!--Achievements Section Start  -->
-    <section id="achievements" class="about-mf sect-pt4 route">
-      <div class="container">
-        <div class="row">
-          <div class="col-sm-12">
-            <div class="box-shadow-full">
-              <div class="row">
-                <div class="col-md-12">
-                  <div class="row">
-                    <div class="col-sm-6 col-md-9">
-                    </div>
-                  </div>
-                  <div class="skill-mf">
-                    <div class="title-box-2 pt-4 pt-md-0">
-                      <h5 class="title-left">
-                        Achievements
-                      </h5>
-                    </div>
-                    <div class="title-box-4 pt-2 pt-md-0">
-                      <h5 class="title-right">
-                        <h4><b>Publications</b></h4>
-                      </h5>
-                    </div>
-                    <ul>                          
-                    <li><p><span><h6 class="title-middle"><a href="https://ieeexplore.ieee.org/document/7860147" target="blank"><u>Non Functional Requirement Analysis for IoT based Smart Traffic Management System</u></a></h6>International Conference on Computing, Communication, Control and Automation (ICCUBEA 2016), Pune, India</span> <span class="pull-right">Aug 2016</span></p></li>
-                    <li><p><span><h6 class="title-middle"><a href="https://ieeexplore.ieee.org/document/7860146" target="blank"><u>IoT based Smart City Traffic Alert System Design</u></a></h6>International Conference on Computing, Communication, Control and Automation (ICCUBEA 2016), Pune, India</span> <span class="pull-right">Aug 2016</span></p></li>
-                    <li><p><span><h6 class="title-middle"><a href="https://ieeexplore.ieee.org/document/7569528" target="blank"><u>Design Space Exploration for IoT based Traffic Density Indication System</u></a></h6>International Conference on Recent Trends in Information Technology (ICRTIT 2016), Chennai, India</span> <span class="pull-right">Apr 2016</span></p></li>
-                    <li><p><span><h6 class="title-middle"><a href="https://ieeexplore.ieee.org/document/7570909" target="blank"><u>Device to Device Interaction Analysis in IoT based Smart Traffic Management System</u></a></h6>IEEE Symposium on Colossal Data Analysis and Networking (CDAN ’16), Indore, India</span> <span class="pull-right">Mar 2016</span></p></li>
-                    <li><p><span><h6 class="title-middle"><a href="https://ieeexplore.ieee.org/document/7570887" target="blank"><u>App Controlled: Cloud Service Oriented Smart City Traffic Management</u></a></h6>IEEE Symposium on Colossal Data Analysis and Networking (CDAN ’16), Indore, India</span> <span class="pull-right">Mar 2016</span></p></li>
-                    <li><p><span><h6 class="title-middle"><a href="https://ieeexplore.ieee.org/document/7860146" target="blank"><u>IoT Enabled Innovative Traffic Monitoring Architecture for Smart City</u></a></h6>International IEEE India Conference (INDICON 2016), IISc, India</span> <span class="pull-right">Dec 2015</span></p></li>
-                    <li><p><span><h6 class="title-middle"><a href="https://ieeexplore.ieee.org/document/7380573" target="blank"><u>Evolution of IoT in Smart Vehicles: An Overview</u></a></h6>International Conference on Green Computing and Internet of Things (ICGCIoT 2016), Delhi, India</span> <span class="pull-right">Oct 2015</span></p></li>
-                    <li><p><span><h6 class="title-middle"><a href="http://www.krishisanskriti.org/vol_image/21Jan201604012870%20%20%20%20%20%20%20SHUBHAM%20MAHALANK%20%20%20%20%20%20%20%20%20%201732-1735.pdf" target="blank"><u>Throttle Valve Control using Electromagnetic Regenerative Suspensions</u></a></h6>Journal of Basic and Applied Engineering Research</span> <span class="pull-right">Oct 2015</span></p></li>
-                    </ul>
-                    <div class="title-box-4 pt-2 pt-md-0">
-                      <h5 class="title-right">
-                        <h4><b>Certifications</b></h4>
-                      </h5>
-                    </div>
-                    <ul>                          
-<!--                       <li><p><span><h6 class="title-middle" ><a href="https://courses.edx.org/certificates/cbb85ab20f4c48bebb18656149d3ced4" target="blank"><u>Introduction to Computer Science and Programming Using Python</u></a></h5>Massachusetts Institute of Technology</span> <span class="pull-right">Nov 2016</span></p></li>
-                      <li><p><span><h6 class="title-middle"><a href="https://www.coursera.org/account/accomplishments/certificate/KH67SCH9UWFN" target="blank"><u>Control of Mobile Robots</u></a></h6>Georgia Institute of Technology</span> <span class="pull-right">Sep 2016</span></p></li> -->
-
-                      
-                      <li><p><span><h6 class="title-middle"><a href="" target="blank"><u>Goethe-Zertifikat A2</u></a></h6>Goethe Institut</span> <span class="pull-right">Nov 2026 (Expected)</span></p></li>
-                      <li><p><span><h6 class="title-middle"><a href="" target="blank"><u>Goethe-Zertifikat A1: Start Deutsch 1</u></a></h6>Goethe Institut</span> <span class="pull-right">Sep 2025</span></p></li>
-                      <li><p><span><h6 class="title-middle"><a href="https://www.coursera.org/account/accomplishments/specialization/EGPZ26ZBYX9D" target="blank"><u>Deep Learning Specialization</u></a></h6>deeplearning.ai</span> <span class="pull-right">Oct 2020</span></p></li>
-                      <li><p><span><h6 class="title-middle"><a href="https://www.coursera.org/account/accomplishments/professional-cert/FU3B72R23475" target="blank"><u>IBM Data Science Professional Certificate</u></a></h6>IBM</span> <span class="pull-right">Nov 2019</span></p></li>
-                      <li><p><span><h6 class="title-middle"><a href="https://courses.edx.org/certificates/fbe02841897c4fbe8705668a6e84dc91" target="blank"><u>Applied Machine Learning</u></a></h6>Microsoft</span> <span class="pull-right">Sep 2016</span></p></li>
-                      <li><p><span><h6 class="title-middle"><a href="https://www.coursera.org/account/accomplishments/certificate/A66G68CRNMDD" target="blank"><u>Machine Learning</u></a></h6>Stanford University</span> <span class="pull-right">Sep 2016</span></p></li>
-                      <li><p><span><h6 class="title-middle"><a href="https://courses.edx.org/certificates/d65c5120b7734a3f8979239230fbbfa2" target="blank"><u>Programming with Python for Data Science</u></a></h6>Microsoft</span> <span class="pull-right">Sep 2016</span></p></li>
-                      <li><p><span><h6 class="title-middle"><a href="https://courses.edx.org/certificates/50ed09af509043eca8e6203efd5f16ee" target="blank"><u>Principles of Machine Learning</u></a></h6>Microsoft</span> <span class="pull-right">Aug 2016</span></p></li>
-                       <li><p><span><h6 class="title-middle"><a href="https://courses.edx.org/certificates/f9163ac8327d4cefa68a2d681d01e8ff" target="blank"><u>Enabling Technologies for Data Science and Analytics: The Internet of Things</u></a></h6>Columbia University</span> <span class="pull-right">Apr 2016</span></p></li>
-                      <li><p><span><h6 class="title-middle"><a href="https://courses.edx.org/certificates/0f7f7d0c613447a7bb9efbc04dff5f59" target="blank"><u>Machine Learning for Data Science and Analytics</u></a></h6>Columbia University</span> <span class="pull-right">Mar 2016</span></p></li>
-<!--                       <li><p><span><h6 class="title-middle"><a href="https://s3.amazonaws.com/verify.edx.org/downloads/e7af69e262e642e99c6343c1599156a1/Certificate.pdf" target="blank"><u>Autonomous Navigation for Flying Robots</u></a></h5>Technical University of Munich</span> <span class="pull-right">Jul 2015</span></p></li> -->
-                      <li><p><span><h6 class="title-middle"><a href="img/Coursera_Certificate_v1-9741149382710.pdf" target="blank"><u>Image and Video Processing</u></a></h6>Duke University</span> <span class="pull-right">Mar 2015</span></p></li>
-                    </ul>
-                    <div class="title-box-4 pt-2 pt-md-0">
-                      <h5 class="title-right">
-                        <h4><b>Awards and Accomplishments</b></h4>
-                      </h5>
-                    </div>
-                    <ul>                                          
-                      <li>Awarded with  <b>Excellence in Research Certificate</b> by Electronics Association, BVBCET for outstanding research </br>work in the field of Embedded Systems for Academic Year 2015-16<span class="pull-right">May 2016</span></li>
-                      <li>Successfully completed the <a href="https://openbadgepassport.com/app/badge/info/125836" target="blank"><u>International Internship on CAN Protocol with ARM Cortex M3</u></a><span class="pull-right">Jul 2015</span></li>
-                      <li>Participated and enrolled in a certified course, <b>Global Immersion in Innovation & Entrepreneurship</b> as a part of </br> Student exchange program held at University of Massachusetts, Lowell, aimed at providing participants with </br>technology, innovation and business development tools & techniques<span class="pull-right">Jun 2014</span></li>
-                      <li>Second Runner-Up in  <b>Indo-US Robo League</b> organised by Robotics & Computer Applications, Institute Of USA </br>and Technophilia Systems <span class="pull-right">Mar 2014</span></li>
-                      <li>Awarded with <b>Certificate of Academic Excellence</b> for securing first rank to the institution at </br>State Pre-University Examinations <span class="pull-right">May 2012</span></li>                  
-                    </ul>
-                  </div>
-                </div>
-
-                  </div>
-              </div>
-            </div>
-          </div>
-        </div>
+    <figure class="closing-quote">
+      <div class="closing-quote-content">
+        <blockquote><p>Stay Hungry, Stay Foolish!</p></blockquote>
+        <i class="fa fa-quote-right closing-quote-icon" aria-hidden="true"></i>
       </div>
-    </section>
-    <!--Achievements Section End  -->
-
-    <!--/ Section Blog Star /-->
-    <!-- <section id="blog" class="blog-mf sect-pt4 route">
-    <div class="container">
-      <div class="row">
-        <div class="col-sm-12">
-          <div class="title-box text-center">
-            <h3 class="title-a">
-              Blog
-            </h3>
-            <p class="subtitle-a">
-              Lorem ipsum, dolor sit amet consectetur adipisicing elit.
-            </p>
-            <div class="line-mf"></div>
-          </div>
-        </div>
-      </div>
-      <div class="row">
-        <div class="col-md-4">
-          <div class="card card-blog">
-            <div class="card-img">
-              <a href="blog-single.html"><img src="img/post-1.jpg" alt="" class="img-fluid"></a>
-            </div>
-            <div class="card-body">
-              <div class="card-category-box">
-                <div class="card-category">
-                  <h6 class="category">Travel</h6>
-                </div>
-              </div>
-              <h3 class="card-title"><a href="blog-single.html">See more ideas about Travel</a></h3>
-              <p class="card-description">
-                Proin eget tortor risus. Pellentesque in ipsum id orci porta dapibus. Praesent sapien massa, convallis
-                a pellentesque nec,
-                egestas non nisi.
-              </p>
-            </div>
-            <div class="card-footer">
-              <div class="post-author">
-                <a href="#">
-                  <img src="img/testimonial-2.jpg" alt="" class="avatar rounded-circle">
-                  <span class="author">Morgan Freeman</span>
-                </a>
-              </div>
-              <div class="post-date">
-                <span class="ion-ios-clock-outline"></span> 10 min
-              </div>
-            </div>
-          </div>
-        </div>
-        <div class="col-md-4">
-          <div class="card card-blog">
-            <div class="card-img">
-              <a href="blog-single.html"><img src="img/post-2.jpg" alt="" class="img-fluid"></a>
-            </div>
-            <div class="card-body">
-              <div class="card-category-box">
-                <div class="card-category">
-                  <h6 class="category">Web Design</h6>
-                </div>
-              </div>
-              <h3 class="card-title"><a href="blog-single.html">See more ideas about Travel</a></h3>
-              <p class="card-description">
-                Proin eget tortor risus. Pellentesque in ipsum id orci porta dapibus. Praesent sapien massa, convallis
-                a pellentesque nec,
-                egestas non nisi.
-              </p>
-            </div>
-            <div class="card-footer">
-              <div class="post-author">
-                <a href="#">
-                  <img src="img/testimonial-2.jpg" alt="" class="avatar rounded-circle">
-                  <span class="author">Morgan Freeman</span>
-                </a>
-              </div>
-              <div class="post-date">
-                <span class="ion-ios-clock-outline"></span> 10 min
-              </div>
-            </div>
-          </div>
-        </div>
-        <div class="col-md-4">
-          <div class="card card-blog">
-            <div class="card-img">
-              <a href="blog-single.html"><img src="img/post-3.jpg" alt="" class="img-fluid"></a>
-            </div>
-            <div class="card-body">
-              <div class="card-category-box">
-                <div class="card-category">
-                  <h6 class="category">Web Design</h6>
-                </div>
-              </div>
-              <h3 class="card-title"><a href="blog-single.html">See more ideas about Travel</a></h3>
-              <p class="card-description">
-                Proin eget tortor risus. Pellentesque in ipsum id orci porta dapibus. Praesent sapien massa, convallis
-                a pellentesque nec,
-                egestas non nisi.
-              </p>
-            </div>
-            <div class="card-footer">
-              <div class="post-author">
-                <a href="#">
-                  <img src="img/testimonial-2.jpg" alt="" class="avatar rounded-circle">
-                  <span class="author">Morgan Freeman</span>
-                </a>
-              </div>
-              <div class="post-date">
-                <span class="ion-ios-clock-outline"></span> 10 min
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section> -->
-    <!--/ Section Blog End /-->
-
-    <!--/ Section Testimonials Star /-->
-    <div class="testimonials paralax-mf bg-image" style="background-image: url(img/overlay-bg.jpg)">
-    <div class="overlay-mf"></div>
-    <div class="container">
-      <div class="row">
-        <div class="col-md-12">
-          <div id="testimonial-mf" class="owl-carousel owl-theme">
-            <div class="testimonial-box">
-              <div class="author-test">
-                <!-- <img src="img/testimonial-2.jpg" alt="" class="rounded-circle b-shadow-a"> -->
-                <span class="author">Steve Jobs</span>
-              </div>
-              <div class="content-test">
-                <p class="description lead">
-                  Stay Hungry, Stay Foolish!
-                </p>
-                <span class="comit"><i class="fa fa-quote-right"></i></span>
-              </div>
-            </div>
-            <!-- <div class="testimonial-box">
-              <div class="author-test">
-                <img src="img/testimonial-4.jpg" alt="" class="rounded-circle b-shadow-a">
-                <span class="author">Marta Socrate</span>
-              </div>
-              <div class="content-test">
-                <p class="description lead">
-                  Curabitur arcu erat, accumsan id imperdiet et, porttitor at sem. Lorem ipsum dolor sit amet,
-                  consectetur adipiscing elit.
-                </p>
-                <span class="comit"><i class="fa fa-quote-right"></i></span>
-              </div>
-            </div> -->
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-    <!--/ Services Section Start /-->
-    <!-- <section id="service" class="services-mf route">
-    <div class="container">
-      <div class="row">
-        <div class="col-sm-12">
-          <div class="title-box text-center">
-            <h3 class="title-a">
-              Services
-            </h3>
-            <p class="subtitle-a">
-              Lorem ipsum, dolor sit amet consectetur adipisicing elit.
-            </p>
-            <div class="line-mf"></div>
-          </div>
-        </div>
-      </div>
-      <div class="row">
-        <div class="col-md-4">
-          <div class="service-box">
-            <div class="service-ico">
-              <span class="ico-circle"><i class="ion-monitor"></i></span>
-            </div>
-            <div class="service-content">
-              <h2 class="s-title">Web Design</h2>
-              <p class="s-description text-center">
-                Lorem ipsum dolor sit amet consectetur adipisicing elit. Magni adipisci eaque autem fugiat! Quia,
-                provident vitae! Magni
-                tempora perferendis eum non provident.
-              </p>
-            </div>
-          </div>
-        </div>
-        <div class="col-md-4">
-          <div class="service-box">
-            <div class="service-ico">
-              <span class="ico-circle"><i class="ion-code-working"></i></span>
-            </div>
-            <div class="service-content">
-              <h2 class="s-title">Web Development</h2>
-              <p class="s-description text-center">
-                Lorem ipsum dolor sit amet consectetur adipisicing elit. Magni adipisci eaque autem fugiat! Quia,
-                provident vitae! Magni
-                tempora perferendis eum non provident.
-              </p>
-            </div>
-          </div>
-        </div>
-        <div class="col-md-4">
-          <div class="service-box">
-            <div class="service-ico">
-              <span class="ico-circle"><i class="ion-camera"></i></span>
-            </div>
-            <div class="service-content">
-              <h2 class="s-title">Photography</h2>
-              <p class="s-description text-center">
-                Lorem ipsum dolor sit amet consectetur adipisicing elit. Magni adipisci eaque autem fugiat! Quia,
-                provident vitae! Magni
-                tempora perferendis eum non provident.
-              </p>
-            </div>
-          </div>
-        </div>
-        <div class="col-md-4">
-          <div class="service-box">
-            <div class="service-ico">
-              <span class="ico-circle"><i class="ion-android-phone-portrait"></i></span>
-            </div>
-            <div class="service-content">
-              <h2 class="s-title">Responsive Design</h2>
-              <p class="s-description text-center">
-                Lorem ipsum dolor sit amet consectetur adipisicing elit. Magni adipisci eaque autem fugiat! Quia,
-                provident vitae! Magni
-                tempora perferendis eum non provident.
-              </p>
-            </div>
-          </div>
-        </div>
-        <div class="col-md-4">
-          <div class="service-box">
-            <div class="service-ico">
-              <span class="ico-circle"><i class="ion-paintbrush"></i></span>
-            </div>
-            <div class="service-content">
-              <h2 class="s-title">Graphic Design</h2>
-              <p class="s-description text-center">
-                Lorem ipsum dolor sit amet consectetur adipisicing elit. Magni adipisci eaque autem fugiat! Quia,
-                provident vitae! Magni
-                tempora perferendis eum non provident.
-              </p>
-            </div>
-          </div>
-        </div>
-        <div class="col-md-4">
-          <div class="service-box">
-            <div class="service-ico">
-              <span class="ico-circle"><i class="ion-stats-bars"></i></span>
-            </div>
-            <div class="service-content">
-              <h2 class="s-title">Marketing Services</h2>
-              <p class="s-description text-center">
-                Lorem ipsum dolor sit amet consectetur adipisicing elit. Magni adipisci eaque autem fugiat! Quia,
-                provident vitae! Magni
-                tempora perferendis eum non provident.
-              </p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section> -->
-    <!--/ Services Section End /-->
-
-    <!--/ Portfolio Section Start /-->
-    <!-- <section id="work" class="portfolio-mf sect-pt4 route">
-    <div class="container">
-      <div class="row">
-        <div class="col-sm-12">
-          <div class="title-box text-center">
-            <h3 class="title-a">
-              Portfolio
-            </h3>
-            <p class="subtitle-a">
-              Lorem ipsum, dolor sit amet consectetur adipisicing elit.
-            </p>
-            <div class="line-mf"></div>
-          </div>
-        </div>
-      </div>
-      <div class="row">
-        <div class="col-md-4">
-          <div class="work-box">
-            <a href="img/work-1.jpg" data-lightbox="gallery-mf">
-              <div class="work-img">
-                <img src="img/work-1.jpg" alt="" class="img-fluid">
-              </div>
-              <div class="work-content">
-                <div class="row">
-                  <div class="col-sm-8">
-                    <h2 class="w-title">Lorem impsum dolor</h2>
-                    <div class="w-more">
-                      <span class="w-ctegory">Web Design</span> / <span class="w-date">18 Sep. 2018</span>
-                    </div>
-                  </div>
-                  <div class="col-sm-4">
-                    <div class="w-like">
-                      <span class="ion-ios-plus-outline"></span>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </a>
-          </div>
-        </div>
-        <div class="col-md-4">
-          <div class="work-box">
-            <a href="img/work-2.jpg" data-lightbox="gallery-mf">
-              <div class="work-img">
-                <img src="img/work-2.jpg" alt="" class="img-fluid">
-              </div>
-              <div class="work-content">
-                <div class="row">
-                  <div class="col-sm-8">
-                    <h2 class="w-title">Loreda Cuno Nere</h2>
-                    <div class="w-more">
-                      <span class="w-ctegory">Web Design</span> / <span class="w-date">18 Sep. 2018</span>
-                    </div>
-                  </div>
-                  <div class="col-sm-4">
-                    <div class="w-like">
-                      <span class="ion-ios-plus-outline"></span>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </a>
-          </div>
-        </div>
-        <div class="col-md-4">
-          <div class="work-box">
-            <a href="img/work-3.jpg" data-lightbox="gallery-mf">
-              <div class="work-img">
-                <img src="img/work-3.jpg" alt="" class="img-fluid">
-              </div>
-              <div class="work-content">
-                <div class="row">
-                  <div class="col-sm-8">
-                    <h2 class="w-title">Mavrito Lana Dere</h2>
-                    <div class="w-more">
-                      <span class="w-ctegory">Web Design</span> / <span class="w-date">18 Sep. 2018</span>
-                    </div>
-                  </div>
-                  <div class="col-sm-4">
-                    <div class="w-like">
-                      <span class="ion-ios-plus-outline"></span>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </a>
-          </div>
-        </div>
-        <div class="col-md-4">
-          <div class="work-box">
-            <a href="img/work-4.jpg" data-lightbox="gallery-mf">
-              <div class="work-img">
-                <img src="img/work-4.jpg" alt="" class="img-fluid">
-              </div>
-              <div class="work-content">
-                <div class="row">
-                  <div class="col-sm-8">
-                    <h2 class="w-title">Bindo Laro Cado</h2>
-                    <div class="w-more">
-                      <span class="w-ctegory">Web Design</span> / <span class="w-date">18 Sep. 2018</span>
-                    </div>
-                  </div>
-                  <div class="col-sm-4">
-                    <div class="w-like">
-                      <span class="ion-ios-plus-outline"></span>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </a>
-          </div>
-        </div>
-        <div class="col-md-4">
-          <div class="work-box">
-            <a href="img/work-5.jpg" data-lightbox="gallery-mf">
-              <div class="work-img">
-                <img src="img/work-5.jpg" alt="" class="img-fluid">
-              </div>
-              <div class="work-content">
-                <div class="row">
-                  <div class="col-sm-8">
-                    <h2 class="w-title">Studio Lena Mado</h2>
-                    <div class="w-more">
-                      <span class="w-ctegory">Web Design</span> / <span class="w-date">18 Sep. 2018</span>
-                    </div>
-                  </div>
-                  <div class="col-sm-4">
-                    <div class="w-like">
-                      <span class="ion-ios-plus-outline"></span>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </a>
-          </div>
-        </div>
-        <div class="col-md-4">
-          <div class="work-box">
-            <a href="img/work-6.jpg" data-lightbox="gallery-mf">
-              <div class="work-img">
-                <img src="img/work-6.jpg" alt="" class="img-fluid">
-              </div>
-              <div class="work-content">
-                <div class="row">
-                  <div class="col-sm-8">
-                    <h2 class="w-title">Studio Big Bang</h2>
-                    <div class="w-more">
-                      <span class="w-ctegory">Web Design</span> / <span class="w-date">18 Sep. 2017</span>
-                    </div>
-                  </div>
-                  <div class="col-sm-4">
-                    <div class="w-like">
-                      <span class="ion-ios-plus-outline"></span>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </a>
-          </div>
-        </div>
-        
-      </div>
-    </div>
-  </section> -->
-    <!--/ Portfolio Section End /-->
-
-  <!--/ Section Contact-Footer Star /-->
-  <!-- <section class="paralax-mf footer-paralax bg-image sect-mt4 route" style="background-image: url(img/overlay-bg.jpg)">
-    <div class="overlay-mf"></div>
-    <div class="container">
-      <div class="row">
-        <div class="col-sm-12">
-          <div class="contact-mf">
-            <div id="contact" class="box-shadow-full">
-              <div class="row">
-                <div class="col-md-6">
-                  <div class="title-box-2">
-                    <h5 class="title-left">
-                      Send Message Us
-                    </h5>
-                  </div>
-                  <div>
-                      <form action="" method="post" role="form" class="contactForm">
-                      <div id="sendmessage">Your message has been sent. Thank you!</div>
-                      <div id="errormessage"></div>
-                      <div class="row">
-                        <div class="col-md-12 mb-3">
-                          <div class="form-group">
-                            <input type="text" name="name" class="form-control" id="name" placeholder="Your Name" data-rule="minlen:4" data-msg="Please enter at least 4 chars" />
-                            <div class="validation"></div>
-                          </div>
-                        </div>
-                        <div class="col-md-12 mb-3">
-                          <div class="form-group">
-                            <input type="email" class="form-control" name="email" id="email" placeholder="Your Email" data-rule="email" data-msg="Please enter a valid email" />
-                            <div class="validation"></div>
-                          </div>
-                        </div>
-                        <div class="col-md-12 mb-3">
-                            <div class="form-group">
-                              <input type="text" class="form-control" name="subject" id="subject" placeholder="Subject" data-rule="minlen:4" data-msg="Please enter at least 8 chars of subject" />
-                              <div class="validation"></div>
-                            </div>
-                        </div>
-                        <div class="col-md-12 mb-3">
-                          <div class="form-group">
-                            <textarea class="form-control" name="message" rows="5" data-rule="required" data-msg="Please write something for us" placeholder="Message"></textarea>
-                            <div class="validation"></div>
-                          </div>
-                        </div>
-                        <div class="col-md-12">
-                          <button type="submit" class="button button-a button-big button-rouded">Send Message</button>
-                        </div>
-                      </div>
-                    </form>
-                  </div>
-                </div>
-                <div class="col-md-6">
-                  <div class="title-box-2 pt-4 pt-md-0">
-                    <h5 class="title-left">
-                      Get in Touch
-                    </h5>
-                  </div>
-                  <div class="more-info">
-                    <p class="lead">
-                      Lorem ipsum dolor sit amet consectetur adipisicing elit. Facilis dolorum dolorem soluta quidem
-                      expedita aperiam aliquid at.
-                      Totam magni ipsum suscipit amet? Autem nemo esse laboriosam ratione nobis
-                      mollitia inventore?
-                    </p>
-                    <ul class="list-ico">
-                      <li><span class="ion-ios-location"></span> 329 WASHINGTON ST BOSTON, MA 02108</li>
-                      <li><span class="ion-ios-telephone"></span> (617) 557-0089</li>
-                      <li><span class="ion-email"></span> contact@example.com</li>
-                    </ul>
-                  </div>
-                  <div class="socials">
-                    <ul>
-                      <li><a href=""><span class="ico-circle"><i class="ion-social-facebook"></i></span></a></li>
-                      <li><a href=""><span class="ico-circle"><i class="ion-social-instagram"></i></span></a></li>
-                      <li><a href=""><span class="ico-circle"><i class="ion-social-twitter"></i></span></a></li>
-                      <li><a href=""><span class="ico-circle"><i class="ion-social-pinterest"></i></span></a></li>
-                    </ul>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section> -->
-  <!-- / Section Contact-footer End / -->
-
-  <a href="#" class="back-to-top"><i class="fa fa-chevron-up"></i></a>
-  <div id="preloader"></div>
-
-  <!-- JavaScript Libraries -->
-  <script src="lib/jquery/jquery.min.js"></script>
-  <script src="lib/jquery/jquery-migrate.min.js"></script>
-  <script src="lib/popper/popper.min.js"></script>
-  <script src="lib/bootstrap/js/bootstrap.min.js"></script>
-  <script src="lib/easing/easing.min.js"></script>
-  <script src="lib/counterup/jquery.waypoints.min.js"></script>
-  <script src="lib/counterup/jquery.counterup.js"></script>
-  <script src="lib/owlcarousel/owl.carousel.min.js"></script>
-  <script src="lib/lightbox/js/lightbox.min.js"></script>
-  <script src="lib/typed/typed.min.js"></script>
-  <!-- Contact Form JavaScript File -->
-  <script src="contactform/contactform.js"></script>
-
-  <!-- Template Main Javascript File -->
-  <script src="js/main.js"></script>
-
+      <figcaption>Steve Jobs</figcaption>
+    </figure>
+  </main>
+  <footer class="shell footer">
+    <p>Shubham Mahalank</p>
+    <a class="button top-icon" href="#page-top" aria-label="Back to top" title="Back to top">
+      <span aria-hidden="true">↑</span>
+    </a>
+  </footer>
+  <a class="button top-icon back-to-top" href="#home" aria-label="Back to top" title="Back to top" hidden>
+    <span aria-hidden="true">↑</span>
+  </a>
 </body>
 </html>
